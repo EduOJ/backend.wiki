@@ -3,7 +3,7 @@
 
 感谢上方来自 TUNA 的文案
 
-
+**讨论区： https://github.com/EduOJ/backend/discussions/80**
 ### 1. 邮件通知/验证系统
 项目编号：210110012
 #### 项目描述
